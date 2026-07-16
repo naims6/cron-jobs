@@ -1,7 +1,8 @@
 import express from "express";
+import { startCronJob } from "./schedulers/schedulers.js";
 const app = express();
 
-app.use(express.json());
+startCronJob();
 
 app.listen(3000, () => {
   console.log("Server is running on port 3000");
